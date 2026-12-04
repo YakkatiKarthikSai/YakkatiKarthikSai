@@ -16,10 +16,14 @@
 
 <img src="assets/karthik-projects.svg" width="100%" alt="Selected projects: ThreatLens XDR security monitoring dashboard; AI Resume Analyzer for résumé and job matching; an educational web vulnerability scanner for authorized testing; and Sai Assistant, a conversational app with document understanding.">
 
-- [ThreatLens XDR](https://github.com/YakkatiKarthikSai/threatlens-xdr) — Security monitoring dashboard for reviewing logs and highlighting suspicious activity.
-- [AI Resume Analyzer](https://ai-resumex-analyzer.vercel.app/) — Compare a résumé with a target role and identify skills, ATS compatibility, and areas to improve.
-- [Web Vulnerability Scanner](https://github.com/YakkatiKarthikSai/Web-Vulnerability-Scanner) — Educational tool for assessing common web security issues in authorized environments.
-- Sai Assistant — Conversational application with document understanding and persistent interactions.
+*Project names link to source code; live demos are included where available.*
+
+| Project | Overview | Live demo |
+| --- | --- | --- |
+| [**ThreatLens XDR**](https://github.com/YakkatiKarthikSai/threatlens-xdr) | Security monitoring dashboard for log analysis and suspicious-activity detection. | — |
+| [**AI Resume Analyzer**](https://github.com/YakkatiKarthikSai/AI-Resume-Analyzer) | Evaluates résumé quality, role fit, ATS compatibility, and skill gaps. | [Open demo](https://ai-resumex-analyzer.vercel.app/) |
+| [**Web Vulnerability Scanner**](https://github.com/YakkatiKarthikSai/Web-Vulnerability-Scanner) | Educational assessment of common web security issues in authorized environments. | [Open demo](https://web-vulnerability-scanner-nu.vercel.app/) |
+| [**Sai Assistant**](https://github.com/YakkatiKarthikSai/Sai-Assistant) | AI assistant with document understanding and persistent memory. | — |
 
 ## K² Digital
 
