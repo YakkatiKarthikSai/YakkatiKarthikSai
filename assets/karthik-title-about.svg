@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="01 About: Hello, I'm Karthik.">
+  <defs><linearGradient id="kta-line" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="1160" y2="0"><stop stop-color="#C77B9B"/><stop offset=".65" stop-color="#701A3D"/><stop offset="1" stop-color="#701A3D" stop-opacity="0"/></linearGradient></defs>
+  <style>.kta-serif{font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif}.kta-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.kta-line{stroke-dasharray:1200;stroke-dashoffset:1200;animation:kta-draw 1.8s cubic-bezier(.65,0,.35,1) .4s forwards}@keyframes kta-draw{to{stroke-dashoffset:0}}@media(prefers-reduced-motion:reduce){.kta-line{animation:none;stroke-dashoffset:0}}</style>
+  <text class="kta-mono" x="40" y="30" font-size="12" letter-spacing="3" fill="#C77B9B"><tspan fill="#E5B5C7">01</tspan>   ABOUT</text>
+  <text class="kta-serif" x="38" y="82" font-size="44" font-weight="300" fill="#F8F0F3">Hello, I’m <tspan font-style="italic" fill="#E5B5C7">Karthik.</tspan></text>
+  <text class="kta-mono" x="1160" y="30" text-anchor="end" font-size="10.5" letter-spacing="2.4" fill="#B6A3AC">WHO I AM</text>
+  <path class="kta-line" d="M40 106H1160" stroke="url(#kta-line)" stroke-width="1"/>
+</svg>

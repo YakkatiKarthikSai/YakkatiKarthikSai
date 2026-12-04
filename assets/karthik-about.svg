@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390" role="img" aria-labelledby="ka-t ka-d">
+  <title id="ka-t">About Karthik Sai Yakkati</title>
+  <desc id="ka-d">Computer Science and Engineering student at SASTRA University. Interested in software development, AI and cybersecurity. JEE Main 2024: 96.69 percentile. Co-founder and Technical Lead at K² Digital.</desc>
+  <defs>
+    <linearGradient id="ka-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#190B12"/><stop offset="1" stop-color="#10070C"/></linearGradient>
+    <radialGradient id="ka-glow" cx="85%" cy="25%" r="70%"><stop stop-color="#701A3D" stop-opacity=".58"/><stop offset="1" stop-color="#451126" stop-opacity="0"/></radialGradient>
+    <pattern id="ka-scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#F8F0F3" opacity=".025"/></pattern>
+  </defs>
+  <style>
+    .ka-serif{font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif}
+    .ka-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .ka-sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+    .ka-in{animation:ka-in 1s cubic-bezier(.16,1,.3,1) both}
+    @keyframes ka-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    @media(prefers-reduced-motion:reduce){.ka-in{animation:none}}
+  </style>
+  <rect width="1200" height="390" rx="20" fill="url(#ka-bg)"/>
+  <rect width="1200" height="390" rx="20" fill="url(#ka-glow)"/>
+  <rect x=".5" y=".5" width="1199" height="389" rx="19.5" fill="none" stroke="#C77B9B" stroke-opacity=".2"/>
+  <g class="ka-in">
+    <rect x="38" y="38" width="740" height="314" rx="14" fill="#10070C" stroke="#C77B9B" stroke-opacity=".3"/>
+    <rect x="38" y="38" width="740" height="314" rx="14" fill="url(#ka-scan)"/>
+    <path d="M38 52a14 14 0 0 1 14-14h712a14 14 0 0 1 14 14v26H38z" fill="#190B12"/>
+    <line x1="38" y1="78" x2="778" y2="78" stroke="#C77B9B" stroke-opacity=".22"/>
+    <circle cx="60" cy="58" r="5" fill="#701A3D"/><circle cx="78" cy="58" r="5" fill="#451126"/><circle cx="96" cy="58" r="5" fill="#451126"/>
+    <text class="ka-mono" x="408" y="62" text-anchor="middle" font-size="11" letter-spacing="1.5" fill="#B6A3AC">karthik@portfolio: ~</text>
+    <g class="ka-mono" font-size="14">
+      <text x="66" y="120" fill="#C77B9B">$</text><text x="90" y="120" fill="#F8F0F3">whoami</text>
+      <text x="66" y="151" fill="#701A3D">→</text><text x="90" y="151" fill="#B6A3AC">Karthik Sai Yakkati · Software · Security</text>
+      <text x="66" y="190" fill="#C77B9B">$</text><text x="90" y="190" fill="#F8F0F3">cat education.txt</text>
+      <text x="66" y="221" fill="#701A3D">→</text><text x="90" y="221" fill="#B6A3AC">CSE · SASTRA University · 2024—2028</text>
+      <text x="66" y="260" fill="#C77B9B">$</text><text x="90" y="260" fill="#F8F0F3">cat interests.txt</text>
+      <text x="66" y="291" fill="#701A3D">→</text><text x="90" y="291" fill="#B6A3AC">software development · AI · cybersecurity</text>
+      <text x="66" y="330" fill="#C77B9B">$</text><text x="90" y="330" fill="#F8F0F3">echo $PRINCIPLE</text>
+      <text x="66" y="347" fill="#701A3D">→</text>
+    </g>
+    <text class="ka-sans" x="90" y="347" font-size="12" fill="#B6A3AC">Build useful software. Keep security in mind.</text>
+  </g>
+  <g class="ka-in" style="animation-delay:.25s">
+    <rect x="812" y="50" width="348" height="92" rx="14" fill="#190B12" stroke="#C77B9B" stroke-opacity=".28"/>
+    <rect x="812" y="50" width="3" height="92" rx="1.5" fill="#C77B9B"/>
+    <text class="ka-mono" x="836" y="78" font-size="10" letter-spacing="2" fill="#C77B9B">JEE MAIN · 2024</text>
+    <text class="ka-serif" x="836" y="119" font-size="34" fill="#F8F0F3">96.69<tspan class="ka-sans" font-size="13" fill="#B6A3AC"> percentile</tspan></text>
+    <rect x="812" y="160" width="348" height="92" rx="14" fill="#190B12" stroke="#C77B9B" stroke-opacity=".28"/>
+    <rect x="812" y="160" width="3" height="92" rx="1.5" fill="#C77B9B"/>
+    <text class="ka-mono" x="836" y="188" font-size="10" letter-spacing="2" fill="#C77B9B">CO-FOUNDER · TECH LEAD</text>
+    <text class="ka-serif" x="836" y="229" font-size="30" fill="#F8F0F3">K² Digital</text>
+    <rect x="812" y="270" width="348" height="72" rx="14" fill="#190B12" stroke="#C77B9B" stroke-opacity=".28"/>
+    <rect x="812" y="270" width="3" height="72" rx="1.5" fill="#C77B9B"/>
+    <text class="ka-mono" x="836" y="298" font-size="10" letter-spacing="2" fill="#C77B9B">CURRENTLY STUDYING</text>
+    <text class="ka-sans" x="836" y="324" font-size="15" fill="#F8F0F3">Computer Science &amp; Engineering</text>
+  </g>
+</svg>

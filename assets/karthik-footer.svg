@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" width="1200" height="190" role="img" aria-labelledby="kf-t">
+  <title id="kf-t">Karthik Sai Yakkati — Building useful software, with security in mind.</title>
+  <defs>
+    <linearGradient id="kf-bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#10070C"/><stop offset="1" stop-color="#190B12"/></linearGradient>
+    <radialGradient id="kf-glow" cx="50%" cy="100%" r="70%"><stop stop-color="#701A3D" stop-opacity=".65"/><stop offset="1" stop-color="#451126" stop-opacity="0"/></radialGradient>
+    <linearGradient id="kf-line" x1="100" y1="0" x2="1100" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#701A3D" stop-opacity="0"/><stop offset=".5" stop-color="#C77B9B"/><stop offset="1" stop-color="#701A3D" stop-opacity="0"/></linearGradient>
+  </defs>
+  <style>
+    .kf-serif{font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif}
+    .kf-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .kf-in{animation:kf-in 1.3s ease both}
+    @keyframes kf-in{from{opacity:0}to{opacity:1}}
+    @media(prefers-reduced-motion:reduce){.kf-in{animation:none}}
+  </style>
+  <rect width="1200" height="190" rx="18" fill="url(#kf-bg)"/>
+  <rect width="1200" height="190" rx="18" fill="url(#kf-glow)"/>
+  <path d="M100 121H1100" stroke="url(#kf-line)" stroke-width="1"/>
+  <circle cx="600" cy="121" r="3" fill="#F8F0F3"><animate attributeName="r" values="3;5;3" dur="3s" repeatCount="indefinite"/></circle>
+  <g class="kf-in">
+    <text class="kf-serif" x="600" y="83" text-anchor="middle" font-size="52" font-style="italic" fill="#E5B5C7">Karthik Sai Yakkati</text>
+    <text class="kf-serif" x="600" y="157" text-anchor="middle" font-size="19" font-style="italic" fill="#F8F0F3">Building useful software, with security in mind.</text>
+    <text class="kf-mono" x="600" y="180" text-anchor="middle" font-size="10" letter-spacing="2.5" fill="#B6A3AC">SOFTWARE · SECURITY · DIGITAL EXPERIENCES</text>
+  </g>
+</svg>

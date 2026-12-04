@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="04 K² Digital: Two founders. One studio.">
+  <defs><linearGradient id="kts-line" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="1160" y2="0"><stop stop-color="#C77B9B"/><stop offset=".65" stop-color="#701A3D"/><stop offset="1" stop-color="#701A3D" stop-opacity="0"/></linearGradient></defs>
+  <style>.kts-serif{font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif}.kts-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.kts-line{stroke-dasharray:1200;stroke-dashoffset:1200;animation:kts-draw 1.8s cubic-bezier(.65,0,.35,1) .4s forwards}@keyframes kts-draw{to{stroke-dashoffset:0}}@media(prefers-reduced-motion:reduce){.kts-line{animation:none;stroke-dashoffset:0}}</style>
+  <text class="kts-mono" x="40" y="30" font-size="12" letter-spacing="3" fill="#C77B9B"><tspan fill="#E5B5C7">04</tspan>   THE STUDIO</text>
+  <text class="kts-serif" x="38" y="82" font-size="44" font-weight="300" fill="#F8F0F3">Two founders. <tspan font-style="italic" fill="#E5B5C7">One studio.</tspan></text>
+  <text class="kts-mono" x="1160" y="30" text-anchor="end" font-size="10.5" letter-spacing="2.4" fill="#B6A3AC">K² DIGITAL · EST. 2026</text>
+  <path class="kts-line" d="M40 106H1160" stroke="url(#kts-line)" stroke-width="1"/>
+</svg>

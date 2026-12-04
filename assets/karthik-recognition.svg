@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" width="1200" height="190" role="img" aria-labelledby="kr-t kr-d">
+  <title id="kr-t">Recognition and milestones</title>
+  <desc id="kr-d">JEE Main 2024: 96.69 percentile. B.Tech Computer Science and Engineering at SASTRA University, 2024 to 2028. Co-founder and Technical Lead at K² Digital.</desc>
+  <defs>
+    <linearGradient id="kr-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#190B12"/><stop offset="1" stop-color="#10070C"/></linearGradient>
+    <radialGradient id="kr-glow" cx="50%" cy="0%" r="95%"><stop stop-color="#701A3D" stop-opacity=".52"/><stop offset="1" stop-color="#451126" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .kr-serif{font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif}
+    .kr-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .kr-sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+  </style>
+  <rect width="1200" height="190" rx="18" fill="url(#kr-bg)"/>
+  <rect width="1200" height="190" rx="18" fill="url(#kr-glow)"/>
+  <rect x=".5" y=".5" width="1199" height="189" rx="17.5" fill="none" stroke="#C77B9B" stroke-opacity=".2"/>
+  <g transform="translate(28 26)">
+    <rect width="365" height="138" rx="14" fill="#10070C" fill-opacity=".6" stroke="#C77B9B" stroke-opacity=".27"/>
+    <text class="kr-mono" x="24" y="34" font-size="10" letter-spacing="2" fill="#C77B9B">ACADEMIC MILESTONE · 2024</text>
+    <text class="kr-serif" x="24" y="82" font-size="34" fill="#F8F0F3">JEE Main</text>
+    <text class="kr-sans" x="24" y="112" font-size="16" fill="#E5B5C7">96.69 percentile</text>
+  </g>
+  <g transform="translate(418 26)">
+    <rect width="365" height="138" rx="14" fill="#10070C" fill-opacity=".6" stroke="#C77B9B" stroke-opacity=".27"/>
+    <text class="kr-mono" x="24" y="34" font-size="10" letter-spacing="2" fill="#C77B9B">EDUCATION · 2024—2028</text>
+    <text class="kr-serif" x="24" y="80" font-size="27" fill="#F8F0F3">SASTRA University</text>
+    <text class="kr-sans" x="24" y="111" font-size="15" fill="#B6A3AC">B.Tech · Computer Science &amp; Engineering</text>
+  </g>
+  <g transform="translate(808 26)">
+    <rect width="365" height="138" rx="14" fill="#10070C" fill-opacity=".6" stroke="#C77B9B" stroke-opacity=".27"/>
+    <text class="kr-mono" x="24" y="34" font-size="10" letter-spacing="2" fill="#C77B9B">BUILDING · K² DIGITAL</text>
+    <text class="kr-serif" x="24" y="80" font-size="28" fill="#F8F0F3">Co-founder</text>
+    <text class="kr-sans" x="24" y="111" font-size="15" fill="#B6A3AC">Technical Lead · Web development</text>
+  </g>
+</svg>
