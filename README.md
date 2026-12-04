@@ -14,12 +14,36 @@
 
 ## Selected Projects
 
-<img src="assets/karthik-projects.svg" width="100%" alt="Selected projects: ThreatLens XDR security monitoring dashboard; AI Resume Analyzer for résumé and job matching; an educational web vulnerability scanner for authorized testing; and Sai Assistant, a conversational app with document understanding.">
-
-- [ThreatLens XDR](https://github.com/YakkatiKarthikSai/threatlens-xdr) — Security monitoring dashboard for reviewing logs and highlighting suspicious activity.
-- [AI Resume Analyzer](https://ai-resumex-analyzer.vercel.app/) — Compare a résumé with a target role and identify skills, ATS compatibility, and areas to improve.
-- [Web Vulnerability Scanner](https://github.com/YakkatiKarthikSai/Web-Vulnerability-Scanner) — Educational tool for assessing common web security issues in authorized environments.
-- Sai Assistant — Conversational application with document understanding and persistent interactions.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>ThreatLens XDR</h3>
+      <p>Security monitoring dashboard for log analysis and suspicious-activity detection.</p>
+      <p><strong>Stack:</strong> Next.js, TypeScript, Tailwind CSS, Recharts</p>
+      <p><a href="https://github.com/YakkatiKarthikSai/threatlens-xdr">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>AI Resume Analyzer</h3>
+      <p>Evaluates résumé quality, role fit, ATS compatibility, and skill gaps.</p>
+      <p><strong>Stack:</strong> Python, FastAPI, AI/ML, NLP</p>
+      <p><a href="https://github.com/YakkatiKarthikSai/AI-Resume-Analyzer">Source code</a> | <a href="https://ai-resumex-analyzer.vercel.app/">Live demo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Web Vulnerability Scanner</h3>
+      <p>Educational assessment of common web security issues in authorized environments.</p>
+      <p><strong>Stack:</strong> Python, web security</p>
+      <p><a href="https://github.com/YakkatiKarthikSai/Web-Vulnerability-Scanner">Source code</a> | <a href="https://web-vulnerability-scanner-nu.vercel.app/">Live demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Sai Assistant</h3>
+      <p>AI assistant with document understanding and persistent memory.</p>
+      <p><strong>Stack:</strong> Next.js, TypeScript, FastAPI, LLMs</p>
+      <p><a href="https://github.com/YakkatiKarthikSai/Sai-Assistant">Source code</a></p>
+    </td>
+  </tr>
+</table>
 
 ## K² Digital
 
